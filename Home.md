@@ -17,4 +17,4 @@
 ### Problemas encontrados:
 * [Lista de Errores]()
 ### About:
-* Spirit Tower: [About]()
+* Spirit Tower: [About](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/About)
