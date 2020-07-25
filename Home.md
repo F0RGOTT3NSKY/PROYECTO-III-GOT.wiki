@@ -6,11 +6,11 @@
 * [Historias de Usuario](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Historias-de-Usuario)
 * [Criticalidad](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/1)
 * [Plan de Iteraciones](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/2)
-* [Descomposicion en Tareas](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descomposición-en-Tareas)
+* [Descomposición en Tareas](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descomposición-en-Tareas)
 * [Asignación de Tareas](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/3)
-### Diagramas:
-* [Diagrama de Clases](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Diagramas-de-Clases)
-* [Diagrama de Arquitectura](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Diagramas-de-Arquitectura)
+### Diagramas Desarrolados:
+* [Diagramas de Clases](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Diagramas-de-Clases)
+* [Diagramas de Arquitectura](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Diagramas-de-Arquitectura)
 ### Estructuras | Algoritmos desarrollados:
 * [Descripción de Estructuras de Datos Desarrollados](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripción-de-Estructuras-de-Datos-Desarrollados)
 * [Descripción de Algoritmos Desarrollados](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripción-de-Algoritmos-Desarrollados)
