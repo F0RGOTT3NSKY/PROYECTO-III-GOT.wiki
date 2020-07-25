@@ -1,5 +1,5 @@
 ## Proyecto 3:
-### Descripción del problema:
+### Descripción de GOT:
 * [Descripción del Proyecto](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripción-del-Proyecto)
 ### Planificación y administración del proyecto:
 * [Lista de Features](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/4)
