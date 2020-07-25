@@ -3,7 +3,8 @@
 * [Descripción del Proyecto](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripcion-del-Proyecto)
 ### Planificación y administración del proyecto:
 * [Lista de features]()
-* [Historias de usuario | Criticalidad]()
+* [Historias de usuario]()
+* [Criticalidad]()
 * [Plan de Iteraciones]()
 * [Descomposicion en Tareas]()
 * [Asignación de Tareas]()
@@ -11,8 +12,9 @@
 * [Diagrama de Clases]()
 * [Diagrama de Arquitectura]()
 ### Estructuras | Algoritmos desarrollados:
-* [Estructuras | Algoritmos]()
-### Bugs:
-* [Lista de Bugs]()
+* [Estructuras]()
+* [Algoritmos]()
+### Problemas encontrados:
+* [Lista de Errores]()
 ### About:
 * Spirit Tower: [About]()
