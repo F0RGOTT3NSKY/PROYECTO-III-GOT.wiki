@@ -2,8 +2,8 @@
 ### Descripción del problema:
 * [Descripción del Proyecto](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripcion-del-Proyecto)
 ### Planificación y administración del proyecto:
-* [Lista de features]()
-* [Historias de usuario]()
+* [Lista de Features]()
+* [Historias de Usuario]()
 * [Criticalidad]()
 * [Plan de Iteraciones]()
 * [Descomposicion en Tareas]()
@@ -16,5 +16,5 @@
 * [Algoritmos]()
 ### Problemas encontrados:
 * [Lista de Errores]()
-### About:
-* Spirit Tower: [About](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/About)
+### Acerca de GOT:
+* [About](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/About)
