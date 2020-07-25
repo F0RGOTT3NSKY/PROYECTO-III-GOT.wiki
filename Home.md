@@ -2,19 +2,19 @@
 ### Descripción del problema:
 * [Descripción del Proyecto](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripcion-del-Proyecto)
 ### Planificación y administración del proyecto:
-* [Lista de Features]()
-* [Historias de Usuario]()
-* [Criticalidad]()
-* [Plan de Iteraciones]()
-* [Descomposicion en Tareas]()
-* [Asignación de Tareas]()
+* [Lista de Features](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/4)
+* [Historias de Usuario](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Historias-de-Usuario)
+* [Criticalidad](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/1)
+* [Plan de Iteraciones](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/2)
+* [Descomposicion en Tareas](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descomposición-en-Tareas)
+* [Asignación de Tareas](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/3)
 ### Diagramas:
-* [Diagrama de Clases]()
-* [Diagrama de Arquitectura]()
+* [Diagrama de Clases](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Diagramas-de-Clases)
+* [Diagrama de Arquitectura](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Diagramas-de-Arquitectura)
 ### Estructuras | Algoritmos desarrollados:
-* [Estructuras]()
-* [Algoritmos]()
+* [Descripción de Estructuras de Datos Desarrollados](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripción-de-Estructuras-de-Datos-Desarrollados)
+* [Descripción de Algoritmos Desarrollados](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/Descripción-de-Algoritmos-Desarrollados)
 ### Problemas encontrados:
-* [Lista de Errores]()
+* [Lista de Errores](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/projects/5)
 ### Acerca de GOT:
 * [About](https://github.com/R3DP4R4D153/PROYECTO-III-GOT/wiki/About)
