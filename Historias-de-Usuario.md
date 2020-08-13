@@ -13,3 +13,7 @@
 * Yo como usuario quiero hacer commits a la hora de subir archivos.
 
 * Yo como usuario quiero retroceder en algún punto de los archivos que edité.
+
+* Yo como usuario quiero conectarme al servidor.
+
+* Yo como usuario quiero visualizar la consola.
