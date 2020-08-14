@@ -1,1 +1,2 @@
-a
+## Árbol binario
+El Árbol binario es una estructura de datos, la cual, a diferencia del convencional, solo permite a cada nodo tener 2 hijos. Esta estructura es utilizada en el código de huffman, el cual bytes de entrada en un árbol binario, el cual luego es recorrido para encontrar el valor en código binario de cada caracter y por ende, del input original.
