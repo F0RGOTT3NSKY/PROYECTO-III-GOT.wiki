@@ -2,6 +2,8 @@
 
 * Yo como usuario quiero crear un repositorio.
 
+* Yo como usuario quiero poder tener la lista de comandos que pueda utilizar.
+
 * Yo como usuario quiero poder subir archivos a mis repositorios.
 
 * Yo como usuario quiero poder actualizar los archivos de los repositorios.
