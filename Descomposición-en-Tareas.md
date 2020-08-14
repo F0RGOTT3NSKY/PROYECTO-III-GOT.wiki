@@ -42,3 +42,7 @@
   + Inicializar consola
   + Mostrar ventana
   + Mostrar informacion
+* Yo como usuario quiero poder tener la lista de comandos que pueda utilizar.
+  + Detectar comando
+  + Contactar al servidor
+  + Desplegar guia de comandos
